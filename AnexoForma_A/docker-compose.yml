@@ -1,0 +1,9 @@
+services:
+  mongo-shell:
+    image: mongo:8.0
+    entrypoint: ["mongosh"]
+    working_dir: /datos
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./datos:/datos:ro
